@@ -12,7 +12,7 @@ pipeline {
         stage('Build and Deploy') {
             steps {
                 sh '''
-                    cd ~/projects/employee-management
+                    cd /home/addweb/projects/employee-management
                     docker compose up -d --build
                 '''
             }
